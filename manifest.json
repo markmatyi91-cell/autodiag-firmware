@@ -1,7 +1,7 @@
 {
-  "version": "0.4.1",
-  "size": 1405552,
-  "sha256": "aab435d33df0d20aef366e35b547288a8979ee36e9d3b837d44449dc8e3df881",
-  "sig": "MEQCIBoOGl6ykohPwFtaflc9vbOkX4j3IqdP/yAvwFTFduvyAiAmDkTdVKZHrR8NJ7uZb5xmktXws2ThH/NJxQSxwEeZEw==",
-  "url": "https://raw.githubusercontent.com/markmatyi91-cell/autodiag-firmware/main/firmware-0.4.1.bin"
+  "version": "0.4.2",
+  "size": 1405808,
+  "sha256": "0721e44f257425e1608cbe86dc5ecf09f7f891a176889ba4a7dbc4e2060c194f",
+  "sig": "MEUCIE9118QctBZAqMyuUn2rVY+dbniXWg5tnCGFDC0T446xAiEApx2NHAa/aJ3CYqfCy816LnBwVF+ilD57tV/+o0AseM0=",
+  "url": "https://raw.githubusercontent.com/markmatyi91-cell/autodiag-firmware/main/firmware-0.4.2.bin"
 }
